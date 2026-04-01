@@ -1,0 +1,38 @@
+{
+  "Index": {
+    "title": "Igor Tereshchenko",
+    "subtitle": "Frontend Developer",
+    "about_short": "Creating clean, efficient, and user-centric web applications with React and TypeScript.",
+    "projects": "Featured Projects",
+    "contact": "Get in touch"
+  },
+  "About": {
+    "title": "About Me",
+    "description": "Hello! My name is Igor, and I am a passionate front-end developer. My journey into IT began with a deep interest in the mechanisms behind the creation of digital products. My specialization is the development of modern, clean, and responsive web applications, with a focus on high-quality code and an optimized user experience. I strive to create solutions that are not only functional but also intuitive. I am currently in an active search for my first front-end developer position, where I can apply my skills and continue my professional growth. I have a high capacity for learning, am ready to solve complex problems, and am open to new challenges. I would be glad to discuss collaboration opportunities for your projects."
+  },
+  "Skills": {
+  "title": "My Skills",
+  "items": [
+    "HTML5", "CSS3", "JavaScript (ES6+)", "TypeScript", "React", 
+    "React Router", "Next.js", "Tailwind CSS", "MUI", "Vite", 
+    "Redux Toolkit", "Zustand", "React Query", "REST API", "JSON", 
+    "fetch", "Git", "GitHub", "VS Code", "CodeSandbox", 
+    "DevTools (Chrome)", "Webpack", "Jest", "React Testing Library", 
+    "Figma", "WordPress", "Responsive Design", "Cross-browser Compatibility", 
+    "BEM", "Scrum", "UI/UX Design", "CI/CD", "Vercel", "Netlify", "GitHub Projects"
+  ]
+},
+"AdditionalSkills": {
+  "title": "Additional Skills",
+  "items": [
+    "Fast touch typing",
+    "Attention to detail",
+    "Effective time management"
+  ]
+},
+"Contact": {
+  "title": "Contact Me",
+  "email": "igorzenzen2@gmail.com",
+  "github": "github.com/ZorGor8"
+}
+}

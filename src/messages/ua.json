@@ -1,0 +1,33 @@
+{
+  "Index": {
+    "title": "Ігор Терещенко",
+    "subtitle": "Frontend-розробник",
+    "about_short": "Створюю чисті, ефективні та орієнтовані на користувача веб-додатки на React та TypeScript.",
+    "projects": "Обрані проекти",
+    "contact": "Зв'язатися"
+  },
+  "About": {
+    "title": "Про мене",
+    "description": "Привіт! Мене звати Ігор, і я захоплений фронтенд-розробник. Мій шлях в IT почався з глибокого інтересу до механізмів створення цифрових продуктів. Я спеціалізуюся на розробці сучасних та адаптивних веб-додатків з акцентом на якісний код та оптимізований досвід користувача. Я прагну створювати рішення, які є не тільки функціональними, але й інтуїтивно зрозумілими."
+  },
+  "Skills": {
+    "title": "Мої навички",
+    "items": [
+      "HTML5", "CSS3", "JavaScript (ES6+)", "TypeScript", "React", 
+      "React Router", "Next.js", "Tailwind CSS", "MUI", "Vite", 
+      "Redux Toolkit", "Zustand", "React Query", "REST API", "JSON", 
+      "fetch", "Git", "GitHub", "VS Code", "CodeSandbox", 
+      "DevTools (Chrome)", "Webpack", "Jest", "React Testing Library", 
+      "Figma", "WordPress", "Responsive Design", "Cross-browser Compatibility", 
+      "BEM", "Scrum", "UI/UX Design", "CI/CD", "Vercel", "Netlify", "GitHub Projects"
+    ]
+  },
+  "AdditionalSkills": {
+    "title": "Додаткові навички",
+    "items": [
+      "Швидкий сліпий друк",
+      "Увага до деталей",
+      "Ефективний тайм-менеджмент"
+    ]
+  }
+}

@@ -1,8 +1,11 @@
-import type { NextConfig } from "next";
+import createNextIntlPlugin from 'next-intl/plugin';
 
-const nextConfig: NextConfig = {
-  /* config options here */
-  reactCompiler: true,
+// Мы указываем путь ОТНОСИТЕЛЬНО корня проекта
+const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
+
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  // Твои настройки Next.js
 };
 
-export default nextConfig;
+export default withNextIntl(nextConfig);
